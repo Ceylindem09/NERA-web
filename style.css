@@ -1,0 +1,857 @@
+/* NÉRA renkleri */
+
+:root {
+
+  --cream: #f7f3eb;
+
+  --beige: #eee7dd;
+
+  --rose: #ebd5d9;
+
+  --rose-dark: #e4c4ca;
+
+  --ink: #5a4d50;
+
+  --white: #fffdf9;
+
+  --line: #e6d9d5;
+
+  --radius: 14px;
+
+}
+
+/* Genel ayarlar */
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  margin: 0;
+
+  background: var(--white);
+
+  color: var(--ink);
+
+  font-family: Arial, sans-serif;
+
+  line-height: 1.6;
+
+}
+img {
+
+  display: block;
+
+  max-width: 100%;
+
+}
+
+button,
+
+input,
+
+textarea {
+
+  font: inherit;
+
+}
+
+button,
+
+a {
+
+  -webkit-tap-highlight-color: transparent;
+
+}
+
+a {
+
+  color: inherit;
+
+  text-decoration: none;
+
+}
+
+button {
+
+  color: inherit;
+
+  cursor: pointer;
+
+}
+
+/* Üst duyuru şeridi */
+
+.announcement {
+  padding: 9px 16px;
+background: var(--rose);
+
+  text-align: center;
+
+  font-size: 13px;
+
+}
+
+/* Üst menü */
+
+.site-header {
+
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns: 1fr 2fr 1fr;
+
+  align-items: center;
+
+  gap: 20px;
+
+  min-height: 74px;
+
+  padding: 12px 30px;
+
+  background: var(--white);
+
+}
+
+.logo {
+
+  font-family: Georgia, serif;
+
+  font-size: 30px;
+
+  letter-spacing: 2px;
+
+}
+
+.site-nav {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 26px;
+
+  font-size: 14px;
+
+}
+
+.site-nav a {
+
+  transition: color 0.2s ease;
+
+}
+
+.site-nav a:hover {
+
+  color: #a77c83;
+
+}
+
+.menu-button {
+
+  display: none;
+
+}
+
+.header-actions {
+
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+}
+
+.header-actions button {
+
+  padding: 9px 13px;
+
+  border: 0;
+
+  border-radius: 20px;
+
+  background: var(--beige);
+
+}
+
+/* Karşılama alanı */
+
+.hero {
+
+  width: calc(100% - 60px);
+
+  max-width: 1260px;
+
+  min-height: 340px;
+
+  margin: 18px auto;
+
+  padding: 42px;
+
+  border-radius: 4px;
+
+  background: var(--cream);
+
+}
+
+.eyebrow {
+
+  margin: 0 0 15px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+
+}
+
+.hero h1 {
+
+  max-width: 540px;
+
+  margin: 0 0 15px;
+
+  font-family: Georgia, serif;
+
+  font-size: clamp(36px, 5vw, 54px);
+
+  font-weight: 400;
+
+  line-height: 1.08;
+
+}
+
+.hero > p:not(.eyebrow) {
+
+  max-width: 500px;
+
+  margin: 0 0 24px;
+
+  font-size: 16px;
+
+}
+
+.primary-button,
+
+.contact button[type="submit"] {
+
+  display: inline-block;
+
+  padding: 12px 20px;
+
+  border: 0;
+
+  border-radius: 8px;
+
+  background: var(--rose-dark);
+
+  transition: background 0.2s ease, transform 0.2s ease;
+
+}
+
+.primary-button:hover,
+
+.contact button[type="submit"]:hover {
+
+  background: #dcb2bb;
+
+  transform: translateY(-2px);
+
+}
+
+/* Kategori bağlantıları */
+
+.category-nav {
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 14px;
+
+  width: calc(100% - 30px);
+
+  max-width: 1290px;
+
+  margin: 14px auto;
+
+}
+
+.category-nav a {
+
+  padding: 13px 10px;
+
+  border-radius: 12px;
+
+  background: var(--beige);
+
+  text-align: center;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  transition: background 0.2s ease, transform 0.2s ease;
+
+}
+.category-nav a:hover {
+
+  background: #e5d9ca;
+
+  transform: translateY(-2px);
+
+}
+
+/* Ürün koleksiyonu */
+
+.products {
+
+  padding: 24px 30px 30px;
+
+  background: #fcfaf7;
+
+}
+
+.products h2,
+
+.about h2,
+
+.contact h2 {
+
+  margin: 0 0 18px;
+
+  font-family: Georgia, serif;
+
+  font-size: 30px;
+
+  font-weight: 400;
+
+}
+
+.product-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+
+  max-width: 1260px;
+
+  margin: 0 auto;
+
+}
+
+.product-card {
+
+  overflow: hidden;
+
+  padding: 10px;
+
+  border: 1px solid var(--rose);
+
+  border-radius: var(--radius);
+
+  background: var(--rose);
+
+}
+
+.product-card figure {
+
+  overflow: hidden;
+
+  height: 150px;
+
+  margin: 0 0 10px;
+
+  border-radius: 9px;
+
+  background: var(--cream);
+
+}
+
+.product-card img {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: contain;
+
+  transition: transform 0.3s ease;
+
+}
+
+.product-card:hover img {
+
+  transform: scale(1.03);
+
+}
+.product-card h3 {
+
+  margin: 8px 2px 2px;
+
+  font-size: 16px;
+
+}
+
+.product-card p {
+
+  margin: 0 2px 10px;
+
+  font-size: 14px;
+
+}
+
+.add-to-cart {
+
+  padding: 8px 12px;
+
+  border: 0;
+
+  border-radius: 7px;
+
+  background: var(--white);
+
+}
+
+.add-to-cart:hover {
+
+  background: var(--beige);
+
+}
+
+/* Hakkımızda */
+
+.about {
+
+  display: grid;
+
+  grid-template-columns: 150px 1fr;
+
+  gap: 18px;
+
+  align-items: center;
+
+  padding: 22px 30px;
+
+  background: var(--cream);
+
+}
+
+.about h2 {
+
+  margin: 0;
+
+}
+
+.about p {
+
+  max-width: 850px;
+
+  margin: 0;
+
+  font-size: 14px;
+
+}
+
+/* İletişim ve form */
+
+.contact {
+
+  display: grid;
+
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.5fr);
+
+  gap: 30px;
+
+  align-items: center;
+
+  padding: 28px 30px;
+
+  background: #f8eeee;
+
+}
+
+.contact h2 {
+
+  font-size: 27px;
+
+}
+
+.contact p {
+
+  max-width: 430px;
+
+  margin: 0 0 12px;
+
+  font-size: 14px;
+
+}
+
+.contact address {
+
+  font-size: 13px;
+
+  font-style: normal;
+
+}
+
+#contactForm {
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 10px 14px;
+
+  padding: 20px;
+
+  border: 1px solid var(--line);
+
+  border-radius: var(--radius);
+
+  background: var(--white);
+
+}
+
+#contactForm label {
+
+  font-size: 13px;
+
+}
+
+#contactForm input,
+
+#contactForm textarea {
+
+  width: 100%;
+
+  padding: 10px 12px;
+
+  border: 1px solid var(--line);
+
+  border-radius: 7px;
+
+  background: #fff;
+
+}
+
+#contactForm input:focus,
+
+#contactForm textarea:focus {
+
+  outline: 2px solid var(--rose-dark);
+
+  border-color: transparent;
+
+}
+
+#contactForm label[for="message"],
+
+#contactForm textarea,
+
+#contactForm button {
+
+  grid-column: 1 / -1;
+
+}
+
+#contactForm textarea {
+
+  min-height: 90px;
+
+  resize: vertical;
+
+}
+
+#contactForm button {
+
+  justify-self: start;
+
+}
+
+/* Alt bilgi */
+
+.site-footer {
+
+  padding: 15px 20px;
+
+  background: var(--rose);
+
+  text-align: center;
+
+  font-size: 13px;
+
+}
+
+.site-footer p {
+
+  margin: 0 0 6px;
+
+}
+
+.site-footer small {
+
+  font-size: 12px;
+
+}
+
+/* Klavye ile erişilebilirlik */
+
+a:focus-visible,
+
+button:focus-visible {
+
+  outline: 3px solid #a77c83;
+
+  outline-offset: 3px;
+
+}
+
+/* Tablet görünümü */
+
+@media (max-width: 900px) {
+
+  .site-header {
+
+    grid-template-columns: auto 1fr;
+
+    padding: 12px 20px;
+
+  }
+
+  .site-nav {
+
+    grid-column: 1 / -1;
+
+    grid-row: 2;
+
+    gap: 18px;
+
+  }
+
+  .header-actions {
+
+    grid-column: 2;
+
+    grid-row: 1;
+
+  }
+
+  .product-grid {
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  }
+
+  .contact {
+
+    grid-template-columns: 1fr 1.4fr;
+
+    gap: 20px;
+
+  }
+
+}
+
+/* Telefon görünümü */
+
+@media (max-width: 600px) {
+
+  .announcement {
+    padding: 8px 10px;
+    font-size: 11px;
+
+  }
+
+  .site-header {
+    grid-template-columns: 1fr auto auto;
+    gap: 8px;
+    min-height: 62px;
+    padding: 10px 14px;
+
+  }
+
+  .logo {
+    font-size: 25px;
+
+  }
+
+  .menu-button {
+
+    display: block;
+    padding: 8px 10px;
+    border: 0;
+    border-radius: 9px;
+    background: var(--beige);
+    font-size: 12px;
+
+  }
+
+  .site-nav {
+
+    display: none;
+    grid-column: 1 / -1;
+
+    grid-row: 2;
+    flex-direction: column;
+    gap: 0;
+
+    padding: 8px;
+    border-radius: 10px;
+    background: var(--cream);
+
+  }
+
+  .site-nav.is-open {
+    display: flex;
+
+  }
+
+  .site-nav a {
+    padding: 9px;
+
+  }
+
+  .header-actions {
+    grid-column: 3;
+    grid-row: 1;
+    gap: 5px;
+
+  }
+
+  .header-actions button {
+    padding: 7px 8px;
+    font-size: 10px;
+
+  }
+  .hero {
+
+    width: calc(100% - 24px);
+    min-height: 275px;
+    margin: 12px auto;
+    padding: 24px 20px;
+
+  }
+
+  .hero h1 {
+    font-size: 36px;
+
+  }
+
+  .hero > p:not(.eyebrow) {
+    font-size: 14px;
+
+  }
+
+  .category-nav {
+
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    width: calc(100% - 24px);
+    margin: 12px auto;
+
+  }
+
+  .category-nav a {
+    padding: 11px 8px;
+    font-size: 12px;
+
+  }
+
+  .products {
+    padding: 22px 16px;
+  }
+
+  .products h2 {
+    font-size: 26px;
+
+  }
+
+  .product-grid {
+
+    grid-template-columns: 1fr;
+    gap: 14px;
+
+  }
+
+  .product-card figure {
+    height: 180px;
+
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 20px;
+
+  }
+
+  .about h2 {
+    font-size: 25px;
+
+  }
+
+  .contact {
+
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 22px 16px;
+
+  }
+
+  .contact h2 {
+    font-size: 25px;
+  }
+
+  #contactForm {
+    grid-template-columns: 1fr;
+    padding: 15px;
+
+  }
+
+  #contactForm label,
+  #contactForm input,
+  #contactForm textarea,
+  #contactForm button {
+
+    grid-column: 1;
+
+  }
+
+  .site-footer {
+
+    padding: 15px 10px;
+  }
+
+}
+#koleksiyon h2,
+#iletisim h2,
+#iletisim p,
+#iletisim address {
+  color: #000000 !important;
+}
+.product-card[data-featured="true"] figure {
+  height: 100px;
+}
+
+.product-card[data-featured="true"] img {
+  object-fit: cover;
+}
+#contactForm > .form-error {
+    grid-column: 1 / -1 !important;
+    margin: 0;
+}

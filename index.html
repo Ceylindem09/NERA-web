@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="tr">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="wifth=device-width, initial-scale=1.0">
+<title>NÉRA | Doğal Pamuk</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+  <div class="announcement">
+
+    Doğal pamuk, gün boyu rahatlık
+
+  </div>
+
+  <header class="site-header">
+
+    <a class="logo" href="#">NÉRA</a>
+
+    <button class="menu-button" id="menuButton" aria-expanded="false">
+  Menü
+
+    </button>
+
+    <nav class="site-nav" id="siteNav">
+
+      <a href="#pijama">Pijama</a>
+
+      <a href="#ic-giyim">İç giyim</a>
+
+      <a href="#corap">Çorap</a>
+
+      <a href="#ev-giyim">Ev giyim</a>
+
+      <a href="#iletisim">Bize ulaşın</a>
+
+    </nav>
+
+    <div class="header-actions">
+
+      <button id="cartButton">Sepet <span id="cartCount">0</span></button>
+
+      <button id="themeToggle">Tema: Açık / Koyu</button>
+
+    </div>
+
+
+  </header>
+
+  <main>
+
+    <section class="hero">
+
+      <p class="eyebrow">TENİNE İYİ GELEN</p>
+
+      <h1>Pamukla gelen rahatlık.</h1>
+
+      <p>Pijama, iç giyim ve ev rahatlığı için doğal dokunuş.</p>
+
+      <a class="primary-button" href="#koleksiyon">Koleksiyonu keşfet</a>
+
+    </section>
+
+    <nav class="category-nav" aria-label="Ürün kategorileri">
+
+      <a id="pijama" href="#koleksiyon" data-filter="pijama">Pijama</a>
+
+      <a id="ic-giyim" href="#koleksiyon" data-filter="ic-giyim">İç giyim</a>
+
+      <a id="corap" href="#koleksiyon" data-filter="corap">Çorap</a>
+
+      <a id="ev-giyim" href="#koleksiyon" data-filter="ev-giyim">Ev giyim</a>
+
+    </nav>
+    <section class="products" id="koleksiyon">
+      <h2>Öne Çıkan Koleksiyon</h2>
+      <div class="product-grid">
+        <article class="product-card" data-category="one-cikan" data-featured="true">
+          <figure>
+
+            <img src="images/pijama.jpg" alt="Krem renkli pamuklu pijama takımı">
+
+          </figure>
+
+          <h3>Pijama takımı</h3>
+
+          <p>₺1.990</p>
+
+          <button class="add-to-cart">Sepete ekle</button>
+
+        </article>
+        <article class="product-card" data-category="pijama">
+  <figure>
+    <img src="images/Lila pamuklu pijama takımı.png" alt="Lila pamuklu pijama takımı">
+  </figure>
+  <h3>Lila pamuklu pijama takımı</h3>
+  <p>₺1.990</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+
+<article class="product-card" data-category="pijama">
+  <figure>
+    <img src="images/Pudra pembe çiçekli pijama seti.png" alt="Pudra pembe çiçekli pijama seti">
+  </figure>
+  <h3>Pudra pembe pijama takımı</h3>
+  <p>₺1.990</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+        <article class="product-card" data-category="pijama">
+  <figure>
+    <img src="images/Krem çiçek desenli pamuklu pijama seti.png" alt="Desenli pamuklu pijama takımı">
+  </figure>
+  <h3>Desenli pamuklu pijama takımı</h3>
+  <p>₺1.990</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+       <article class="product-card" data-category="one-cikan" data-featured="true">
+
+          <figure>
+
+            <img src="images/corap.jpg.jpg" alt="Yumuşak dokulu pamuklu çoraplar">
+
+          </figure>
+
+          <h3>Pamuklu çorap</h3>
+
+          <p>₺290</p>
+
+          <button class="add-to-cart">Sepete ekle</button>
+
+        </article>
+        <article class="product-card" data-category="corap">
+  <figure>
+    <img src="images/Sade fildişi pamuklu çorap çifti.png" alt="Düz beyaz pamuklu çorap çifti">
+  </figure>
+  <h3>Beyaz pamuklu çorap</h3>
+  <p>₺290</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+
+<article class="product-card" data-category="corap">
+  <figure>
+    <img src="images/Pastel lila pamuklu çorap çifti.png" alt="Düz soft lila pamuklu çorap çifti">
+  </figure>
+  <h3>Soft lila pamuklu çorap</h3>
+  <p>₺290</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+
+<article class="product-card" data-category="corap">
+  <figure>
+    <img src="images/Pudra pembe pamuklu çorap çifti.png" alt="Düz soft pembe pamuklu çorap çifti">
+  </figure>
+  <h3>Soft pembe pamuklu çorap</h3>
+  <p>₺290</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+
+        <article class="product-card" data-category="one-cikan" data-featured="true">
+
+          <figure>
+
+           <img src="images/ic-giyim.jpg" alt="Pudra desenli bralet ve çamaşır seti">
+
+          </figure>
+
+          <h3>Pembe bralet seti</h3>
+
+          <p>₺690</p>
+
+          <button class="add-to-cart">Sepete ekle</button>
+
+        </article>  <article class="product-card" data-category="ic-giyim">
+  <figure>
+    <img src="images/ic-giyim-lila.png" alt="Lila desenli bralet ve çamaşır seti">
+  </figure>
+  <h3>Lila bralet seti</h3>
+  <p>₺690</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+
+<article class="product-card" data-category="ic-giyim">
+  <figure>
+    <img src="images/ic-giyim-beyaz.png" alt="Beyaz desenli bralet ve çamaşır seti">
+  </figure>
+  <h3>Beyaz bralet seti</h3>
+  <p>₺690</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+<article class="product-card" data-category="ic-giyim">
+  <figure>
+    <img src="images/ic-giyim-pembe.png" alt="Pembe bralet seti">
+  </figure>
+  <h3>Pembe bralet seti</h3>
+  <p>₺690</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+<article class="product-card" data-category="ev-giyim">
+  <figure>
+    <img src="images/ev-giyim-krem.png" alt="Krem rengi basic ev giyim takımı">
+  </figure>
+  <h3>Krem basic ev giyim takımı</h3>
+  <p>₺1.990</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+
+<article class="product-card" data-category="ev-giyim">
+  <figure>
+    <img src="images/ev-giyim-toz-pembe.png" alt="Toz pembe basic ev giyim takımı">
+  </figure>
+  <h3>Toz pembe basic ev giyim takımı</h3>
+  <p>₺1.990</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+
+<article class="product-card" data-category="ev-giyim">
+  <figure>
+    <img src="images/ev-giyim-turkuaz.png" alt="Açık turkuaz basic ev giyim takımı">
+  </figure>
+  <h3>Açık turkuaz basic ev giyim takımı</h3>
+  <p>₺1.990</p>
+  <button class="add-to-cart">Sepete ekle</button>
+</article>
+ </div>
+
+    </section>
+
+    <section class="about" id="hakkimizda">
+
+      <h2>Biz Kimiz?</h2>
+
+      <p>NÉRA, %100 pamuklu ürünlerle rahatlığı günlük hayatın parçası yapar.</p>
+
+    </section>
+
+    <section class="contact" id="iletisim">
+
+      <div>
+
+        <h2>Bizimle iletişime geçin</h2>
+
+        <p>Siparişiniz veya ürünlerimiz hakkında bize yazın.</p>
+
+        <address>İletişim formundan bize ulaşabilirsiniz.</address>
+
+      </div>
+
+      <form id="contactForm" action="islem.php" method="POST">
+
+        <label for="name">Adınız</label>
+
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">E-posta adresiniz</label>
+
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Mesajınız</label>
+
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit">Mesaj gönder</button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <p>100% pamuk • Günlük rahatlık • Özenli seçim</p>
+
+    <small>© 2026 NÉRA. Tüm hakları saklıdır.</small>
+
+
+  </footer>
+  </body>
+  </html>  
