@@ -1,34 +1,44 @@
 # NERA – Doğal Pamuk
 
-NERA, pijama, iç giyim, çorap ve ev giyim ürünlerini sergileyen bir web sitesi projesidir.
+## Projenin Amacı
+
+NERA, pijama, iç giyim, çorap ve ev giyim
+ürünlerini sergileyen bir web tasarımı projesidir.
+Kullanıcılara sade, modern ve rahat bir alışveriş
+deneyimi sunmak amacıyla geliştirilmiştir.
+
+## Öğrenci Bilgileri
+
+- Ad Soyad: Ceylin Demir
+- Bölüm: Bilgisayar Programcılığı
+- Ders: Web Tasarımı
 
 ## Kullanılan Teknolojiler
 
-- HTML
-- CSS
+- Figma
+- HTML5
+- CSS3
 - JavaScript
 - PHP
+- GitHub
+- XAMPP
+- InfinityFree
 
-## Özellikler
+## Projenin Özellikleri
 
-- Ürün kategorileri
-- Sepet sistemi
+- Ürün kategorilerinin filtrelenmesi
+- Sepete ürün ekleme
 - Açık ve koyu tema
+- Mobil uyumlu arayüz
 - İletişim formu
-
-## Kurulum
-
-1. Proje klasörünü XAMPP içindeki htdocs klasörüne kopyalayın.
-2. XAMPP üzerinden Apache'yi başlatın.
-3. Tarayıcıda http://localhost/NERA-web/index.html adresini açın.  ## Projenin Amacı
-
-Pamuklu ve rahat giyim ürünlerini kullanıcıların kolayca inceleyebileceği bir web sitesi sunmak.
+- PHP ile form verilerinin işlenmesi
+- Mesaj gönderildi onay sayfası
 
 ## Hedef Kitle
 
 Rahat ve pamuklu giyim ürünlerini tercih eden kullanıcılar.
 
-## Renkler
+## Renk Paleti
 
 - Bej
 - Krem
@@ -41,4 +51,36 @@ Rahat ve pamuklu giyim ürünlerini tercih eden kullanıcılar.
 - İç Giyim
 - Çorap
 - Ev Giyim
+- Biz Kimiz?
 - İletişim
+
+## Canlı Web Sitesi
+
+[NERA - PHP Destekli Canlı Site](https://neraceylin.free.nf/)
+
+[GitHub Pages - Ön Yüz](https://ceylindem09.github.io/NERA-web/)
+
+## Figma Tasarımı
+
+[Figma Tasarım Bağlantısı](https://www.figma.com/design/xiUkeHkZQL9nPw1PiGvybx/)
+
+## Kurulum
+
+1. Proje klasörünü XAMPP içerisindeki htdocs klasörüne kopyalayın.
+2. XAMPP üzerinden Apache'yi başlatın.
+3. Tarayıcıda http://localhost/NERA-web/index.html adresini açın.
+
+## Ekran Görüntüleri
+### Masaüstü Görünümü
+
+![Ana Sayfa](ana-sayfa.png)
+
+![İletişim Formu](iletisim.png)
+
+### Mobil Görünüm
+
+![Mobil Ana Sayfa](mobil.png)
+
+![Mobil Ürünler](mobil-urunler.png)
+
+![Mobil İletişim](mobil-iletisim.png)
