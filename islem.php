@@ -122,7 +122,10 @@ if (file_put_contents(__DIR__. "/kayitlar.txt", $kayit, FILE_APPEND | LOCK_EX) =
       <strong>E-posta adresiniz:</strong><br>
       <?= $safeEmail ?>
     </div>
-
+<p class="message">
+    <strong>Mesajınız:</strong><br>
+    <?= nl2br(htmlspecialchars($message, ENT_QUOTES, "UTF-8")) ?>
+</p>
     <a href="index.html">Ana sayfaya dön</a>
   </main>
 </body>
