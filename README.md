@@ -91,3 +91,9 @@ Rahat ve pamuklu giyim ürünlerini tercih eden kullanıcılar.
 ![Mobil Ürünler](mobil-urunler.png)
 
 ![Mobil İletişim](mobil-iletisim.png)
+
+## PHP Form İşlemleri
+
+- Yerel XAMPP sürümünde form verileri kayitlar.txt dosyasına kaydedilir.
+- InfinityFree sürümünde form doğrulanır ve mesaj özeti gösterilir.
+- Canlı sürümde kalıcı kayıt ve gerçek e-posta gönderimi bulunmaz.
