@@ -11,7 +11,7 @@ deneyimi sunmak amacıyla geliştirilmiştir.
 
 - Ad Soyad: Ceylin Demir
 - Bölüm: Bilgisayar Programcılığı
-- Ders: Web Tasarım
+- Ders: Web Tasarımı
 
 ## Kullanılan Teknolojiler
 
@@ -39,11 +39,18 @@ deneyimi sunmak amacıyla geliştirilmiştir.
 Rahat ve pamuklu giyim ürünlerini tercih eden kullanıcılar.
 
 ## Renk Paleti
+- Bej: #EEE7DD
+- Krem: #F7F3EB
+- Toz pembe: #EBD5D9
+- Koyu toz pembe: #E4C4CA
+- Metin rengi: #5A4D50
+- Arka plan: #FFFDF9
 
-- Bej
-- Krem
-- Toz pembe
+## Yazı Tipleri
 
+- Gelasio: Logo ve başlıklar
+- Arimo: Genel metinler
+- Kaynak: Google Fonts
 ## Site Bölümleri
 
 - Ana Sayfa
