@@ -11,7 +11,7 @@ deneyimi sunmak amacıyla geliştirilmiştir.
 
 - Ad Soyad: Ceylin Demir
 - Bölüm: Bilgisayar Programcılığı
-- Ders: Web Tasarımı
+- Ders: Web Tasarım
 
 ## Kullanılan Teknolojiler
 
