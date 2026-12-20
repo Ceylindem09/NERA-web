@@ -1,4 +1,6 @@
-/* NÉRA renkleri */
+ @import url('https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Gelasio:wght@400;700&display=swap');
+ /* NÉRA renkleri */
+
 
 :root {
 
@@ -42,7 +44,7 @@ body {
 
   color: var(--ink);
 
-  font-family: Arial, sans-serif;
+  font-family: 'Arimo', Arial, sans-serif;
 
   line-height: 1.6;
 
@@ -125,7 +127,7 @@ background: var(--rose);
 
 .logo {
 
-  font-family: Georgia, serif;
+  font-family: 'Gelasio', Georgia, serif;
 
   font-size: 30px;
 
@@ -223,7 +225,7 @@ background: var(--rose);
 
   margin: 0 0 15px;
 
-  font-family: Georgia, serif;
+  font-family: 'Gelasio', Georgia, serif;
 
   font-size: clamp(36px, 5vw, 54px);
 
@@ -332,7 +334,7 @@ background: var(--rose);
 
   margin: 0 0 18px;
 
-  font-family: Georgia, serif;
+  font-family: 'Gelasio', Georgia, serif;
 
   font-size: 30px;
 
